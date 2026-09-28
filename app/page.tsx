@@ -435,13 +435,29 @@ export default function Home() {
       <section className="container mx-auto px-4 sm:px-6 lg:px-8 mt-12 sm:mt-16">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-center font-pretendard text-dark">산학협력기관</h2>
 
-        <div className="mt-8 sm:mt-12 mb-16 sm:mb-28 flex justify-center">
+        <div className="mt-8 sm:mt-12 flex justify-center">
           <Image
             src="/main/Main_흐르는텍스트_산학협력기관.svg"
             alt="산학협력기관 흐르는 텍스트"
             width={1127}
             height={100}
             className="w-full max-w-5xl h-auto object-contain"
+          />
+        </div>
+        <div className="mt-8 sm:mt-12 mb-16 sm:mb-28 flex items-center justify-center gap-6 sm:gap-12">
+          <Image
+            src="/main/한국해양과학기술원.png"
+            alt="한국해양과학기술원 로고"
+            width={335}
+            height={96}
+            className="h-12 sm:h-16 w-auto max-w-[calc(50%-0.75rem)] object-contain"
+          />
+          <Image
+            src="/main/한국조선해양기자재연구원.png"
+            alt="한국조선해양기자재연구원 로고"
+            width={198}
+            height={59}
+            className="h-12 sm:h-16 w-auto max-w-[calc(50%-0.75rem)] object-contain"
           />
         </div>
       </section>
