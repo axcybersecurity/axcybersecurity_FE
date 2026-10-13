@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { postApi } from '../lib/api';
+import marineAxImage from './research/TopicsPicture/marineax_picture1.png';
 
 interface Post {
   id: number;
@@ -122,13 +123,16 @@ export default function Home() {
           <div className="flex items-center justify-center pl-6 lg:pl-12 pr-6 lg:pr-0 lg:-mr-40">
             <div className="max-w-xl">
               <p className="text-2xl sm:text-2xl text-gray-600 mb-3">
-                Information Security &amp; AIoT
+                AX Convergence &amp; Security
               </p>
 
               <h1 className="font-bold leading-tight text-4xl sm:text-4xl lg:text-4xl xl:text-5xl text-[#282828]">
-                AI, 블록체인, IoT 기술로
+                AX융합 보안 기반 모빌리티,
                 <br />
-                미래를 설계하다
+                해양AX, 산업시설, 제조AX, 
+                <br />
+                사이버보안, AI 안전을 
+                <br />견인한다
               </h1>
             </div>
           </div>
@@ -333,14 +337,14 @@ export default function Home() {
               <div className="mb-3 sm:mb-4 flex justify-center">
                 <Image
                   src="/main/Factory.png"
-                  alt="산업시설 사이버보안"
+                  alt="산업시설/제조 AX 융합기술"
                   width={120}
                   height={120}
                   className="object-contain w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24"
                 />
               </div>
               <h3 className="font-bold mb-2 sm:mb-3 text-base sm:text-lg lg:text-xl text-center font-pretendard text-brand">
-                산업시설 사이버보안
+                산업시설/제조 AX 융합기술
               </h3>
               <p className="text-xs sm:text-sm lg:text-base text-gray-600 leading-relaxed text-center font-pretendard">
                 스마트공장, 에너지시설, 원자력 사이버보안
@@ -354,18 +358,18 @@ export default function Home() {
               <div className="mb-3 sm:mb-4 flex justify-center">
                 <Image
                   src="/main/drone.png"
-                  alt="모빌리티 보안"
+                  alt="모빌리티 AX 융합 보안"
                   width={120}
                   height={120}
                   className="object-contain w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24"
                 />
               </div>
-              <h3 className="font-bold mb-2 sm:mb-3 text-base sm:text-lg lg:text-xl text-center font-pretendard text-brand">모빌리티 보안</h3>
+              <h3 className="font-bold mb-2 sm:mb-3 text-base sm:text-lg lg:text-xl text-center font-pretendard text-brand">모빌리티 AX 융합 보안</h3>
               <p className="text-xs sm:text-sm lg:text-base text-gray-600 leading-relaxed text-center font-pretendard">드론, 자동차, 로봇 사이버보안</p>
             </div>
           </Link>
 
-          {/* 아래 2개: 넓을 때 가운데 정렬 */}
+          {/* 아래 3개: 넓을 때 가운데 정렬 */}
           <div className="md:col-span-2 lg:col-span-3 flex flex-col md:flex-row justify-center gap-4 sm:gap-6 lg:gap-8">
             {/* 연구주제 4 */}
             <Link
@@ -408,6 +412,30 @@ export default function Home() {
                 </div>
                 <h3 className="font-bold mb-2 sm:mb-3 text-base sm:text-lg lg:text-xl text-center font-pretendard text-brand">해킹/방어 및 리버싱 기술</h3>
                 <p className="text-xs sm:text-sm lg:text-base text-gray-600 leading-relaxed text-center font-pretendard">역공학, 포렌식기술</p>
+              </div>
+            </Link>
+
+            {/* 연구주제 6 */}
+            <Link
+              href="/research?tab=topics&topic=marine-ax"
+              className="block w-full md:w-1/2 lg:w-1/3"
+            >
+              <div className="bg-white rounded-xl p-4 sm:p-5 lg:p-6 shadow-md hover:shadow-lg transition-shadow h-full">
+                <div className="mb-3 sm:mb-4 flex justify-center">
+                  <Image
+                    src="/main/marine.png"
+                    alt="해양AX융합기술"
+                    width={120}
+                    height={120}
+                    className="object-contain w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24"
+                  />
+                </div>
+                <h3 className="font-bold mb-2 sm:mb-3 text-base sm:text-lg lg:text-xl text-center font-pretendard text-brand">
+                  해양AX융합기술
+                </h3>
+                <p className="text-xs sm:text-sm lg:text-base text-gray-600 leading-relaxed text-center font-pretendard">
+                  해양 분야 AX 융합기술
+                </p>
               </div>
             </Link>
           </div>

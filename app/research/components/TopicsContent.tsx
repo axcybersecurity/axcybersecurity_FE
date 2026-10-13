@@ -26,14 +26,14 @@ const TOPICS: TopicItem[] = [
   },
   {
     id: 'industrial-security',
-    ko: '산업시설 사이버보안',
-    en: 'Industrial Facility Cybersecurity',
+    ko: '산업시설/제조 AX 융합기술',
+    en: 'Industrial Facility/Manufacturing AX Convergence Technology',
     description: '스마트공장, 에너지시설, 원자력 사이버보안'
   },
   {
     id: 'mobility-security',
-    ko: '모빌리티 보안',
-    en: 'Mobility Security',
+    ko: '모빌리티 AX 융합 보안',
+    en: 'Mobility AX Convergence Security',
     description: '드론, 자동차, 로봇 사이버보안'
   },
   {

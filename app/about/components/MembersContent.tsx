@@ -32,7 +32,6 @@ const allMembersData: Member[] = [
   { name: 'Sofi Nafikova', role: '학부연구생', imageUrl: '/구성원소개사진/Sofi_Nafikova.jpg', interests: 'AI', email:'nafikovasofi0@gmail.com'},
   { name: '황진섭', role: '학부연구생', imageUrl: '/구성원소개사진/황진섭.jpg', interests: 'Network Security', email:'hwangjs0823@pusan.ac.kr'},
    
-  { name: '윤승리', role: '전임연구원', imageUrl: '/구성원소개사진/윤승리.jpg', interests: 'RAG / GraphRAG', email:'dbstmdfl11@pusan.ac.kr'}, 
   { name: '주연신', role: '전임연구원', imageUrl: '/구성원소개사진/주연신.jpg', interests: 'Computer Network / Security', email:'jy.soo@pusan.ac.kr'}, 
   
 ];
