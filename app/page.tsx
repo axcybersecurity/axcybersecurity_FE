@@ -127,7 +127,7 @@ export default function Home() {
               </p>
 
               <h1 className="font-bold leading-tight text-4xl sm:text-4xl lg:text-4xl xl:text-5xl text-[#282828]">
-                AX융합 보안 기반 모빌리티,
+                AX융합 기반 모빌리티,
                 <br />
                 해양AX, 산업시설, 제조AX, 
                 <br />
