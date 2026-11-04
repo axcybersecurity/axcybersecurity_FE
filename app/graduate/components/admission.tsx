@@ -7,7 +7,7 @@ export default function Admission() {
       <div className="bg-white pt-10 sm:pt-12">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-gray-900">
-            <span>AX융합 사이버 보안의</span>
+            <span>AX융합 or AX사이버보안의</span>
             <br />
             차세대 연구를 주도할 대학원생을 모집합니다.
           </h2>
@@ -41,7 +41,7 @@ export default function Admission() {
                 <div className="relative">
                   <h3 className="text-xs sm:text-sm font-semibold text-sky-800">지원전공</h3>
                   <p className="mt-6 sm:mt-8 text-xl sm:text-2xl font-bold text-slate-800">
-                    전공 무관
+                    컴퓨터공학/인공지능 <br></br>모두 가능
                   </p>
                 </div>
               </div>
@@ -54,7 +54,7 @@ export default function Admission() {
                 <div className="relative">
                   <h3 className="text-sm font-semibold text-sky-800">모집과정</h3>
                   <p className="mt-6 sm:mt-8 text-xl sm:text-2xl font-bold text-slate-800">
-                    석사, 박사, 석박사통합, 학부연구생, Pos Doc
+                    석사, 박사, 석박사통합, <br></br>학부연구생, Pos Doc
                   </p>
                 </div>
               </div>

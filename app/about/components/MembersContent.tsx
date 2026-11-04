@@ -12,8 +12,7 @@ interface Member {
 }
 
 const allMembersData: Member[] = [
-  { name: '고세화 (랩장)', role: '석박통합', imageUrl: '/구성원소개사진/고세화.jpg', interests: 'Security', email:'kosh7707@pusan.ac.kr'},
-  { name: '김희찬 (부랩장)', role: '석박통합', imageUrl: '/구성원소개사진/김희찬.jpg', interests: 'Blockchain', email:'727khc@gmail.com'},
+  { name: '김희찬', role: '석박통합', imageUrl: '/구성원소개사진/김희찬.jpg', interests: 'Blockchain', email:'727khc@gmail.com'},
   { name: 'Ding Qiuyu', role: '석박통합', imageUrl: '/구성원소개사진/Ding_Qiuyu.jpg', interests: 'AI', email:'ronading@naver.com'},
   { name: 'Morsheda Akter Annie', role: '박사과정', imageUrl: '/구성원소개사진/Morsheda_Akter_Annie.jpg', interests: 'AI', email:'anniislam1108@gmail.com'},
   
@@ -33,6 +32,7 @@ const allMembersData: Member[] = [
   { name: '황진섭', role: '학부연구생', imageUrl: '/구성원소개사진/황진섭.jpg', interests: 'Network Security', email:'hwangjs0823@pusan.ac.kr'},
    
   { name: '주연신', role: '전임연구원', imageUrl: '/구성원소개사진/주연신.jpg', interests: 'Computer Network / Security', email:'jy.soo@pusan.ac.kr'}, 
+  { name: '이초원', role: '연구보조원', imageUrl: '/pnu_logo.png', interests: '', email:''}, 
   
 ];
 
@@ -44,7 +44,7 @@ export default function MembersContent() {
     return member.role === '박사과정' || member.role === '석박통합';
   }
   if (activeTab === '박사후 및 전임 연구원') {
-    return member.role === '박사후연구원' || member.role === '전임연구원';
+    return member.role === '박사후연구원' || member.role === '전임연구원' || member.role === '연구보조원';
   }
   if (activeTab === '석사과정') {
     return member.role === '석사과정' || member.role === '학석통합';
