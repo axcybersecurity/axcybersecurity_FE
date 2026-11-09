@@ -41,7 +41,7 @@ export default function Admission() {
                 <div className="relative">
                   <h3 className="text-xs sm:text-sm font-semibold text-sky-800">지원전공</h3>
                   <p className="mt-6 sm:mt-8 text-xl sm:text-2xl font-bold text-slate-800">
-                    컴퓨터공학/인공지능 <br></br>모두 가능
+                    컴퓨터공학/인공지능 전공 <br></br>모두 가능
                   </p>
                 </div>
               </div>

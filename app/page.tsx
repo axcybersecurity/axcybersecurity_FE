@@ -278,7 +278,7 @@ export default function Home() {
             },
             {
               src: '/result_picture/KCF_picture.png',
-              title: '2025 국가암호공모전 수상',
+              title: '국가암호공모전 수상',
             },
             {
               src: '/result_picture/dive_picture.png',
