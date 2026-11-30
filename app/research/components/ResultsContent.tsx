@@ -237,6 +237,12 @@ export default function ResultsContent() {
                   <li>
                     <strong>2026 DIVE 해커톤</strong> - 발제사 부문 2등 수상
                   </li>
+                  <li>
+                    <strong>6차년도 BK</strong> - 최우수상 수상
+                  </li>
+                  <li>
+                    <strong>2026 MAX CEO 해커톤</strong> - 산업통상지원부 장관상 수상
+                  </li>
                 </ul>
                 {/* 필요하면 위 항목들을 실제 실적에 맞게 수정해서 쓰면 됩니다 */}
               </div>
